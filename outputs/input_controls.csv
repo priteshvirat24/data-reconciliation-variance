@@ -1,0 +1,11 @@
+system,control,status,detail
+A (trading),Required columns present,PASS,missing: none
+A (trading),No null keys,PASS,0 null
+A (trading),Unique keys,PASS,0 duplicates
+A (trading),"Numeric, non-null amounts",PASS,0 invalid
+A (trading),Valid ISO dates,PASS,0 invalid
+B (ledger),Required columns present,PASS,missing: none
+B (ledger),No null keys,PASS,0 null
+B (ledger),Unique keys,PASS,0 duplicates
+B (ledger),"Numeric, non-null amounts",PASS,0 invalid
+B (ledger),Valid ISO dates,PASS,0 invalid

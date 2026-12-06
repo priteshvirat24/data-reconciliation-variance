@@ -1,4 +1,7 @@
-.venv/
 __pycache__/
-outputs/*
-!outputs/.gitkeep
+*.py[cod]
+.venv/
+.pytest_cache/
+.DS_Store
+data/*.csv
+outputs/recon_full.csv

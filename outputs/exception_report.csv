@@ -1,0 +1,301 @@
+break_id,txn_id,status,root_cause,owner,a_amount,b_amount,diff,detected_on,maker,maker_action,evidence_ref,checker,checker_decision,closed_on,state
+BRK-00001,T145875,AMOUNT,Amount break - value differs beyond tolerance,Product Control,17522.38,19274.62,-1752.24,2026-02-02,,,,,,,OPEN
+BRK-00002,T143339,AMOUNT,Amount break - value differs beyond tolerance,Product Control,14221.2,15643.32,-1422.12,2026-02-02,,,,,,,OPEN
+BRK-00003,T148588,AMOUNT,Amount break - value differs beyond tolerance,Product Control,8485.83,7637.25,848.58,2026-02-02,,,,,,,OPEN
+BRK-00004,T105972,AMOUNT,Amount break - value differs beyond tolerance,Product Control,15429.27,16200.73,-771.46,2026-02-02,,,,,,,OPEN
+BRK-00005,T139614,AMOUNT,Amount break - value differs beyond tolerance,Product Control,6908.09,6217.28,690.81,2026-02-02,,,,,,,OPEN
+BRK-00006,T124659,AMOUNT,Amount break - value differs beyond tolerance,Product Control,6665.53,5998.98,666.55,2026-02-02,,,,,,,OPEN
+BRK-00007,T148269,AMOUNT,Amount break - value differs beyond tolerance,Product Control,6324.93,5692.44,632.49,2026-02-02,,,,,,,OPEN
+BRK-00008,T146853,AMOUNT,Amount break - value differs beyond tolerance,Product Control,5176.28,5693.91,-517.63,2026-02-02,,,,,,,OPEN
+BRK-00009,T140666,AMOUNT,Amount break - value differs beyond tolerance,Product Control,5017.58,5519.34,-501.76,2026-02-02,,,,,,,OPEN
+BRK-00010,T105678,AMOUNT,Amount break - value differs beyond tolerance,Product Control,4973.17,4475.85,497.32,2026-02-02,,,,,,,OPEN
+BRK-00011,T130315,AMOUNT,Amount break - value differs beyond tolerance,Product Control,3821.9,3439.71,382.19,2026-02-02,,,,,,,OPEN
+BRK-00012,T106711,AMOUNT,Amount break - value differs beyond tolerance,Product Control,7636.93,8018.78,-381.85,2026-02-02,,,,,,,OPEN
+BRK-00013,T119598,AMOUNT,Amount break - value differs beyond tolerance,Product Control,6523.74,6849.93,-326.19,2026-02-02,,,,,,,OPEN
+BRK-00014,T119975,AMOUNT,Amount break - value differs beyond tolerance,Product Control,2676.01,2408.41,267.6,2026-02-02,,,,,,,OPEN
+BRK-00015,T138952,AMOUNT,Amount break - value differs beyond tolerance,Product Control,2655.92,2921.51,-265.59,2026-02-02,,,,,,,OPEN
+BRK-00016,T143039,AMOUNT,Amount break - value differs beyond tolerance,Product Control,4645.99,4878.29,-232.3,2026-02-02,,,,,,,OPEN
+BRK-00017,T145067,AMOUNT,Amount break - value differs beyond tolerance,Product Control,2221.3,2443.43,-222.13,2026-02-02,,,,,,,OPEN
+BRK-00018,T142751,AMOUNT,Amount break - value differs beyond tolerance,Product Control,2211.82,2433.0,-221.18,2026-02-02,,,,,,,OPEN
+BRK-00019,T104567,AMOUNT,Amount break - value differs beyond tolerance,Product Control,1998.78,2198.66,-199.88,2026-02-02,,,,,,,OPEN
+BRK-00020,T146275,AMOUNT,Amount break - value differs beyond tolerance,Product Control,3697.82,3882.71,-184.89,2026-02-02,,,,,,,OPEN
+BRK-00021,T142430,AMOUNT,Amount break - value differs beyond tolerance,Product Control,1823.57,2005.93,-182.36,2026-02-02,,,,,,,OPEN
+BRK-00022,T137333,AMOUNT,Amount break - value differs beyond tolerance,Product Control,3273.65,3437.33,-163.68,2026-02-02,,,,,,,OPEN
+BRK-00023,T130442,AMOUNT,Amount break - value differs beyond tolerance,Product Control,1626.64,1463.98,162.66,2026-02-02,,,,,,,OPEN
+BRK-00024,T108114,AMOUNT,Amount break - value differs beyond tolerance,Product Control,1585.23,1426.71,158.52,2026-02-02,,,,,,,OPEN
+BRK-00025,T101801,AMOUNT,Amount break - value differs beyond tolerance,Product Control,1566.93,1723.62,-156.69,2026-02-02,,,,,,,OPEN
+BRK-00026,T101416,AMOUNT,Amount break - value differs beyond tolerance,Product Control,2532.81,2659.45,-126.64,2026-02-02,,,,,,,OPEN
+BRK-00027,T108387,AMOUNT,Amount break - value differs beyond tolerance,Product Control,992.56,1091.82,-99.26,2026-02-02,,,,,,,OPEN
+BRK-00028,T145873,AMOUNT,Amount break - value differs beyond tolerance,Product Control,960.59,1056.65,-96.06,2026-02-02,,,,,,,OPEN
+BRK-00029,T114414,AMOUNT,Amount break - value differs beyond tolerance,Product Control,857.6,771.84,85.76,2026-02-02,,,,,,,OPEN
+BRK-00030,T133108,AMOUNT,Amount break - value differs beyond tolerance,Product Control,826.54,743.89,82.65,2026-02-02,,,,,,,OPEN
+BRK-00031,T113058,AMOUNT,Amount break - value differs beyond tolerance,Product Control,1228.05,1289.45,-61.4,2026-02-02,,,,,,,OPEN
+BRK-00032,T117300,AMOUNT,Amount break - value differs beyond tolerance,Product Control,541.23,487.11,54.12,2026-02-02,,,,,,,OPEN
+BRK-00033,T107289,AMOUNT,Amount break - value differs beyond tolerance,Product Control,874.34,918.06,-43.72,2026-02-02,,,,,,,OPEN
+BRK-00034,T131355,AMOUNT,Amount break - value differs beyond tolerance,Product Control,397.0,357.3,39.7,2026-02-02,,,,,,,OPEN
+BRK-00035,T115200,AMOUNT,Amount break - value differs beyond tolerance,Product Control,673.5,707.18,-33.68,2026-02-02,,,,,,,OPEN
+BRK-00036,T100900,MAPPING,Mapping - static data / account code mismatch,Reference Data,2480.92,2480.92,0.0,2026-02-02,,,,,,,OPEN
+BRK-00037,T101212,MAPPING,Mapping - static data / account code mismatch,Reference Data,3598.53,3598.53,0.0,2026-02-02,,,,,,,OPEN
+BRK-00038,T101241,MAPPING,Mapping - static data / account code mismatch,Reference Data,871.73,871.73,0.0,2026-02-02,,,,,,,OPEN
+BRK-00039,T101597,MAPPING,Mapping - static data / account code mismatch,Reference Data,3554.0,3554.0,0.0,2026-02-02,,,,,,,OPEN
+BRK-00040,T102163,MAPPING,Mapping - static data / account code mismatch,Reference Data,2486.0,2486.0,0.0,2026-02-02,,,,,,,OPEN
+BRK-00041,T102344,MAPPING,Mapping - static data / account code mismatch,Reference Data,1011.89,1011.89,0.0,2026-02-02,,,,,,,OPEN
+BRK-00042,T102363,MAPPING,Mapping - static data / account code mismatch,Reference Data,984.58,984.58,0.0,2026-02-02,,,,,,,OPEN
+BRK-00043,T102608,MAPPING,Mapping - static data / account code mismatch,Reference Data,1221.72,1221.72,0.0,2026-02-02,,,,,,,OPEN
+BRK-00044,T103277,MAPPING,Mapping - static data / account code mismatch,Reference Data,5917.44,5917.44,0.0,2026-02-02,,,,,,,OPEN
+BRK-00045,T104596,MAPPING,Mapping - static data / account code mismatch,Reference Data,382.53,382.53,0.0,2026-02-02,,,,,,,OPEN
+BRK-00046,T104972,MAPPING,Mapping - static data / account code mismatch,Reference Data,3460.66,3460.66,0.0,2026-02-02,,,,,,,OPEN
+BRK-00047,T105004,MAPPING,Mapping - static data / account code mismatch,Reference Data,4098.5,4098.5,0.0,2026-02-02,,,,,,,OPEN
+BRK-00048,T108323,MAPPING,Mapping - static data / account code mismatch,Reference Data,2682.71,2682.71,0.0,2026-02-02,,,,,,,OPEN
+BRK-00049,T109887,MAPPING,Mapping - static data / account code mismatch,Reference Data,4534.11,4534.11,0.0,2026-02-02,,,,,,,OPEN
+BRK-00050,T110499,MAPPING,Mapping - static data / account code mismatch,Reference Data,1209.08,1209.08,0.0,2026-02-02,,,,,,,OPEN
+BRK-00051,T111072,MAPPING,Mapping - static data / account code mismatch,Reference Data,2112.5,2112.5,0.0,2026-02-02,,,,,,,OPEN
+BRK-00052,T111132,MAPPING,Mapping - static data / account code mismatch,Reference Data,9889.38,9889.38,0.0,2026-02-02,,,,,,,OPEN
+BRK-00053,T112193,MAPPING,Mapping - static data / account code mismatch,Reference Data,629.59,629.59,0.0,2026-02-02,,,,,,,OPEN
+BRK-00054,T112771,MAPPING,Mapping - static data / account code mismatch,Reference Data,26447.33,26447.33,0.0,2026-02-02,,,,,,,OPEN
+BRK-00055,T113581,MAPPING,Mapping - static data / account code mismatch,Reference Data,749.16,749.16,0.0,2026-02-02,,,,,,,OPEN
+BRK-00056,T114465,MAPPING,Mapping - static data / account code mismatch,Reference Data,40735.52,40735.52,0.0,2026-02-02,,,,,,,OPEN
+BRK-00057,T115801,MAPPING,Mapping - static data / account code mismatch,Reference Data,7585.18,7585.18,0.0,2026-02-02,,,,,,,OPEN
+BRK-00058,T117102,MAPPING,Mapping - static data / account code mismatch,Reference Data,5061.06,5061.06,0.0,2026-02-02,,,,,,,OPEN
+BRK-00059,T118417,MAPPING,Mapping - static data / account code mismatch,Reference Data,1826.36,1826.36,0.0,2026-02-02,,,,,,,OPEN
+BRK-00060,T119001,MAPPING,Mapping - static data / account code mismatch,Reference Data,7494.27,7494.27,0.0,2026-02-02,,,,,,,OPEN
+BRK-00061,T119596,MAPPING,Mapping - static data / account code mismatch,Reference Data,3850.35,3850.35,0.0,2026-02-02,,,,,,,OPEN
+BRK-00062,T119647,MAPPING,Mapping - static data / account code mismatch,Reference Data,1742.09,1742.09,0.0,2026-02-02,,,,,,,OPEN
+BRK-00063,T119832,MAPPING,Mapping - static data / account code mismatch,Reference Data,1748.32,1748.32,0.0,2026-02-02,,,,,,,OPEN
+BRK-00064,T120353,MAPPING,Mapping - static data / account code mismatch,Reference Data,10453.51,10453.51,0.0,2026-02-02,,,,,,,OPEN
+BRK-00065,T120434,MAPPING,Mapping - static data / account code mismatch,Reference Data,842.19,842.19,0.0,2026-02-02,,,,,,,OPEN
+BRK-00066,T121523,MAPPING,Mapping - static data / account code mismatch,Reference Data,3134.7,3134.7,0.0,2026-02-02,,,,,,,OPEN
+BRK-00067,T121591,MAPPING,Mapping - static data / account code mismatch,Reference Data,2358.17,2358.17,0.0,2026-02-02,,,,,,,OPEN
+BRK-00068,T124692,MAPPING,Mapping - static data / account code mismatch,Reference Data,5679.15,5679.15,0.0,2026-02-02,,,,,,,OPEN
+BRK-00069,T125203,MAPPING,Mapping - static data / account code mismatch,Reference Data,8738.73,8738.73,0.0,2026-02-02,,,,,,,OPEN
+BRK-00070,T126529,MAPPING,Mapping - static data / account code mismatch,Reference Data,7700.57,7700.57,0.0,2026-02-02,,,,,,,OPEN
+BRK-00071,T127486,MAPPING,Mapping - static data / account code mismatch,Reference Data,237.43,237.43,0.0,2026-02-02,,,,,,,OPEN
+BRK-00072,T127988,MAPPING,Mapping - static data / account code mismatch,Reference Data,204.99,204.99,0.0,2026-02-02,,,,,,,OPEN
+BRK-00073,T128917,MAPPING,Mapping - static data / account code mismatch,Reference Data,369.76,369.76,0.0,2026-02-02,,,,,,,OPEN
+BRK-00074,T128978,MAPPING,Mapping - static data / account code mismatch,Reference Data,1442.21,1442.21,0.0,2026-02-02,,,,,,,OPEN
+BRK-00075,T129986,MAPPING,Mapping - static data / account code mismatch,Reference Data,288.96,288.96,0.0,2026-02-02,,,,,,,OPEN
+BRK-00076,T129991,MAPPING,Mapping - static data / account code mismatch,Reference Data,5719.86,5719.86,0.0,2026-02-02,,,,,,,OPEN
+BRK-00077,T130277,MAPPING,Mapping - static data / account code mismatch,Reference Data,1325.19,1325.19,0.0,2026-02-02,,,,,,,OPEN
+BRK-00078,T131261,MAPPING,Mapping - static data / account code mismatch,Reference Data,1974.91,1974.91,0.0,2026-02-02,,,,,,,OPEN
+BRK-00079,T131818,MAPPING,Mapping - static data / account code mismatch,Reference Data,14464.9,14464.9,0.0,2026-02-02,,,,,,,OPEN
+BRK-00080,T132549,MAPPING,Mapping - static data / account code mismatch,Reference Data,1414.66,1414.66,0.0,2026-02-02,,,,,,,OPEN
+BRK-00081,T132802,MAPPING,Mapping - static data / account code mismatch,Reference Data,3798.66,3798.66,0.0,2026-02-02,,,,,,,OPEN
+BRK-00082,T133495,MAPPING,Mapping - static data / account code mismatch,Reference Data,4871.15,4871.15,0.0,2026-02-02,,,,,,,OPEN
+BRK-00083,T133797,MAPPING,Mapping - static data / account code mismatch,Reference Data,2274.57,2274.57,0.0,2026-02-02,,,,,,,OPEN
+BRK-00084,T133985,MAPPING,Mapping - static data / account code mismatch,Reference Data,7580.71,7580.71,0.0,2026-02-02,,,,,,,OPEN
+BRK-00085,T135542,MAPPING,Mapping - static data / account code mismatch,Reference Data,2520.3,2520.3,0.0,2026-02-02,,,,,,,OPEN
+BRK-00086,T136370,MAPPING,Mapping - static data / account code mismatch,Reference Data,190.01,190.01,0.0,2026-02-02,,,,,,,OPEN
+BRK-00087,T137176,MAPPING,Mapping - static data / account code mismatch,Reference Data,1161.8,1161.8,0.0,2026-02-02,,,,,,,OPEN
+BRK-00088,T137739,MAPPING,Mapping - static data / account code mismatch,Reference Data,2413.4,2413.4,0.0,2026-02-02,,,,,,,OPEN
+BRK-00089,T137834,MAPPING,Mapping - static data / account code mismatch,Reference Data,595.07,595.07,0.0,2026-02-02,,,,,,,OPEN
+BRK-00090,T137983,MAPPING,Mapping - static data / account code mismatch,Reference Data,2019.66,2019.66,0.0,2026-02-02,,,,,,,OPEN
+BRK-00091,T138652,MAPPING,Mapping - static data / account code mismatch,Reference Data,985.3,985.3,0.0,2026-02-02,,,,,,,OPEN
+BRK-00092,T139511,MAPPING,Mapping - static data / account code mismatch,Reference Data,10266.08,10266.08,0.0,2026-02-02,,,,,,,OPEN
+BRK-00093,T139546,MAPPING,Mapping - static data / account code mismatch,Reference Data,2764.28,2764.28,0.0,2026-02-02,,,,,,,OPEN
+BRK-00094,T141322,MAPPING,Mapping - static data / account code mismatch,Reference Data,4340.91,4340.91,0.0,2026-02-02,,,,,,,OPEN
+BRK-00095,T141775,MAPPING,Mapping - static data / account code mismatch,Reference Data,990.39,990.39,0.0,2026-02-02,,,,,,,OPEN
+BRK-00096,T142436,MAPPING,Mapping - static data / account code mismatch,Reference Data,8239.95,8239.95,0.0,2026-02-02,,,,,,,OPEN
+BRK-00097,T143383,MAPPING,Mapping - static data / account code mismatch,Reference Data,1774.43,1774.43,0.0,2026-02-02,,,,,,,OPEN
+BRK-00098,T143402,MAPPING,Mapping - static data / account code mismatch,Reference Data,3103.61,3103.61,0.0,2026-02-02,,,,,,,OPEN
+BRK-00099,T143477,MAPPING,Mapping - static data / account code mismatch,Reference Data,40525.63,40525.63,0.0,2026-02-02,,,,,,,OPEN
+BRK-00100,T143652,MAPPING,Mapping - static data / account code mismatch,Reference Data,2217.61,2217.61,0.0,2026-02-02,,,,,,,OPEN
+BRK-00101,T143732,MAPPING,Mapping - static data / account code mismatch,Reference Data,1072.12,1072.12,0.0,2026-02-02,,,,,,,OPEN
+BRK-00102,T143993,MAPPING,Mapping - static data / account code mismatch,Reference Data,11099.85,11099.85,0.0,2026-02-02,,,,,,,OPEN
+BRK-00103,T143998,MAPPING,Mapping - static data / account code mismatch,Reference Data,10084.26,10084.26,0.0,2026-02-02,,,,,,,OPEN
+BRK-00104,T144128,MAPPING,Mapping - static data / account code mismatch,Reference Data,940.37,940.37,0.0,2026-02-02,,,,,,,OPEN
+BRK-00105,T144458,MAPPING,Mapping - static data / account code mismatch,Reference Data,3240.93,3240.93,0.0,2026-02-02,,,,,,,OPEN
+BRK-00106,T144900,MAPPING,Mapping - static data / account code mismatch,Reference Data,357.91,357.91,0.0,2026-02-02,,,,,,,OPEN
+BRK-00107,T145196,MAPPING,Mapping - static data / account code mismatch,Reference Data,3479.62,3479.62,0.0,2026-02-02,,,,,,,OPEN
+BRK-00108,T145960,MAPPING,Mapping - static data / account code mismatch,Reference Data,2215.8,2215.8,0.0,2026-02-02,,,,,,,OPEN
+BRK-00109,T146023,MAPPING,Mapping - static data / account code mismatch,Reference Data,259.51,259.51,0.0,2026-02-02,,,,,,,OPEN
+BRK-00110,T146901,MAPPING,Mapping - static data / account code mismatch,Reference Data,1307.71,1307.71,0.0,2026-02-02,,,,,,,OPEN
+BRK-00111,T147218,MAPPING,Mapping - static data / account code mismatch,Reference Data,12135.67,12135.67,0.0,2026-02-02,,,,,,,OPEN
+BRK-00112,T147767,MAPPING,Mapping - static data / account code mismatch,Reference Data,818.48,818.48,0.0,2026-02-02,,,,,,,OPEN
+BRK-00113,T148593,MAPPING,Mapping - static data / account code mismatch,Reference Data,3528.21,3528.21,0.0,2026-02-02,,,,,,,OPEN
+BRK-00114,T149462,MAPPING,Mapping - static data / account code mismatch,Reference Data,230.55,230.55,0.0,2026-02-02,,,,,,,OPEN
+BRK-00115,T149567,MAPPING,Mapping - static data / account code mismatch,Reference Data,61.32,61.32,0.0,2026-02-02,,,,,,,OPEN
+BRK-00116,J900023,MISSING_IN_A,"Missing record - in ledger, not in trading system",Finance - GL team,,4825.57,-4825.57,2026-02-02,,,,,,,OPEN
+BRK-00117,J900020,MISSING_IN_A,"Missing record - in ledger, not in trading system",Finance - GL team,,4569.16,-4569.16,2026-02-02,,,,,,,OPEN
+BRK-00118,J900024,MISSING_IN_A,"Missing record - in ledger, not in trading system",Finance - GL team,,4179.18,-4179.18,2026-02-02,,,,,,,OPEN
+BRK-00119,J900006,MISSING_IN_A,"Missing record - in ledger, not in trading system",Finance - GL team,,3880.92,-3880.92,2026-02-02,,,,,,,OPEN
+BRK-00120,J900019,MISSING_IN_A,"Missing record - in ledger, not in trading system",Finance - GL team,,3647.94,-3647.94,2026-02-02,,,,,,,OPEN
+BRK-00121,J900002,MISSING_IN_A,"Missing record - in ledger, not in trading system",Finance - GL team,,3392.57,-3392.57,2026-02-02,,,,,,,OPEN
+BRK-00122,J900010,MISSING_IN_A,"Missing record - in ledger, not in trading system",Finance - GL team,,3369.0,-3369.0,2026-02-02,,,,,,,OPEN
+BRK-00123,J900018,MISSING_IN_A,"Missing record - in ledger, not in trading system",Finance - GL team,,3349.52,-3349.52,2026-02-02,,,,,,,OPEN
+BRK-00124,J900005,MISSING_IN_A,"Missing record - in ledger, not in trading system",Finance - GL team,,3005.35,-3005.35,2026-02-02,,,,,,,OPEN
+BRK-00125,J900022,MISSING_IN_A,"Missing record - in ledger, not in trading system",Finance - GL team,,2986.77,-2986.77,2026-02-02,,,,,,,OPEN
+BRK-00126,J900017,MISSING_IN_A,"Missing record - in ledger, not in trading system",Finance - GL team,,2783.66,-2783.66,2026-02-02,,,,,,,OPEN
+BRK-00127,J900004,MISSING_IN_A,"Missing record - in ledger, not in trading system",Finance - GL team,,2518.21,-2518.21,2026-02-02,,,,,,,OPEN
+BRK-00128,J900003,MISSING_IN_A,"Missing record - in ledger, not in trading system",Finance - GL team,,2467.31,-2467.31,2026-02-02,,,,,,,OPEN
+BRK-00129,J900009,MISSING_IN_A,"Missing record - in ledger, not in trading system",Finance - GL team,,2351.57,-2351.57,2026-02-02,,,,,,,OPEN
+BRK-00130,J900008,MISSING_IN_A,"Missing record - in ledger, not in trading system",Finance - GL team,,2094.13,-2094.13,2026-02-02,,,,,,,OPEN
+BRK-00131,J900016,MISSING_IN_A,"Missing record - in ledger, not in trading system",Finance - GL team,,1942.79,-1942.79,2026-02-02,,,,,,,OPEN
+BRK-00132,J900000,MISSING_IN_A,"Missing record - in ledger, not in trading system",Finance - GL team,,1825.16,-1825.16,2026-02-02,,,,,,,OPEN
+BRK-00133,J900015,MISSING_IN_A,"Missing record - in ledger, not in trading system",Finance - GL team,,1345.44,-1345.44,2026-02-02,,,,,,,OPEN
+BRK-00134,J900021,MISSING_IN_A,"Missing record - in ledger, not in trading system",Finance - GL team,,892.79,-892.79,2026-02-02,,,,,,,OPEN
+BRK-00135,J900014,MISSING_IN_A,"Missing record - in ledger, not in trading system",Finance - GL team,,836.3,-836.3,2026-02-02,,,,,,,OPEN
+BRK-00136,J900013,MISSING_IN_A,"Missing record - in ledger, not in trading system",Finance - GL team,,824.06,-824.06,2026-02-02,,,,,,,OPEN
+BRK-00137,J900012,MISSING_IN_A,"Missing record - in ledger, not in trading system",Finance - GL team,,789.03,-789.03,2026-02-02,,,,,,,OPEN
+BRK-00138,J900007,MISSING_IN_A,"Missing record - in ledger, not in trading system",Finance - GL team,,768.71,-768.71,2026-02-02,,,,,,,OPEN
+BRK-00139,J900011,MISSING_IN_A,"Missing record - in ledger, not in trading system",Finance - GL team,,588.41,-588.41,2026-02-02,,,,,,,OPEN
+BRK-00140,J900001,MISSING_IN_A,"Missing record - in ledger, not in trading system",Finance - GL team,,168.8,-168.8,2026-02-02,,,,,,,OPEN
+BRK-00141,T115541,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,32040.82,,32040.82,2026-02-02,,,,,,,OPEN
+BRK-00142,T122289,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,19721.24,,19721.24,2026-02-02,,,,,,,OPEN
+BRK-00143,T102454,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,11812.67,,11812.67,2026-02-02,,,,,,,OPEN
+BRK-00144,T106892,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,10933.1,,10933.1,2026-02-02,,,,,,,OPEN
+BRK-00145,T123053,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,9981.46,,9981.46,2026-02-02,,,,,,,OPEN
+BRK-00146,T115896,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,8178.89,,8178.89,2026-02-02,,,,,,,OPEN
+BRK-00147,T105443,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,7451.75,,7451.75,2026-02-02,,,,,,,OPEN
+BRK-00148,T133401,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,6611.28,,6611.28,2026-02-02,,,,,,,OPEN
+BRK-00149,T105855,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,6304.14,,6304.14,2026-02-02,,,,,,,OPEN
+BRK-00150,T117744,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,6124.28,,6124.28,2026-02-02,,,,,,,OPEN
+BRK-00151,T120997,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,5533.18,,5533.18,2026-02-02,,,,,,,OPEN
+BRK-00152,T110363,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,5227.02,,5227.02,2026-02-02,,,,,,,OPEN
+BRK-00153,T105204,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,5056.6,,5056.6,2026-02-02,,,,,,,OPEN
+BRK-00154,T132586,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,4426.86,,4426.86,2026-02-02,,,,,,,OPEN
+BRK-00155,T127209,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,3981.95,,3981.95,2026-02-02,,,,,,,OPEN
+BRK-00156,T106396,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,3611.77,,3611.77,2026-02-02,,,,,,,OPEN
+BRK-00157,T108679,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,3310.09,,3310.09,2026-02-02,,,,,,,OPEN
+BRK-00158,T122326,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,2770.63,,2770.63,2026-02-02,,,,,,,OPEN
+BRK-00159,T123483,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,2700.03,,2700.03,2026-02-02,,,,,,,OPEN
+BRK-00160,T143448,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,2675.23,,2675.23,2026-02-02,,,,,,,OPEN
+BRK-00161,T101682,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,2621.75,,2621.75,2026-02-02,,,,,,,OPEN
+BRK-00162,T103395,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,2413.41,,2413.41,2026-02-02,,,,,,,OPEN
+BRK-00163,T116692,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,2109.62,,2109.62,2026-02-02,,,,,,,OPEN
+BRK-00164,T119398,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,1832.92,,1832.92,2026-02-02,,,,,,,OPEN
+BRK-00165,T102186,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,1807.46,,1807.46,2026-02-02,,,,,,,OPEN
+BRK-00166,T113860,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,1455.73,,1455.73,2026-02-02,,,,,,,OPEN
+BRK-00167,T117001,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,1139.71,,1139.71,2026-02-02,,,,,,,OPEN
+BRK-00168,T119302,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,1113.54,,1113.54,2026-02-02,,,,,,,OPEN
+BRK-00169,T107044,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,1084.88,,1084.88,2026-02-02,,,,,,,OPEN
+BRK-00170,T131490,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,984.5,,984.5,2026-02-02,,,,,,,OPEN
+BRK-00171,T110329,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,913.27,,913.27,2026-02-02,,,,,,,OPEN
+BRK-00172,T125083,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,875.69,,875.69,2026-02-02,,,,,,,OPEN
+BRK-00173,T129886,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,842.82,,842.82,2026-02-02,,,,,,,OPEN
+BRK-00174,T134256,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,728.18,,728.18,2026-02-02,,,,,,,OPEN
+BRK-00175,T134199,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,692.05,,692.05,2026-02-02,,,,,,,OPEN
+BRK-00176,T142231,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,573.1,,573.1,2026-02-02,,,,,,,OPEN
+BRK-00177,T131789,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,459.64,,459.64,2026-02-02,,,,,,,OPEN
+BRK-00178,T115901,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,370.62,,370.62,2026-02-02,,,,,,,OPEN
+BRK-00179,T146170,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,333.51,,333.51,2026-02-02,,,,,,,OPEN
+BRK-00180,T101187,MISSING_IN_B,Missing record - trade not posted to ledger,Ops - Settlements,192.59,,192.59,2026-02-02,,,,,,,OPEN
+BRK-00181,T100850,TIMING,Timing - booked on a different day/period,Ops - Trade Support,1454.63,1454.63,0.0,2026-02-02,,,,,,,OPEN
+BRK-00182,T101002,TIMING,Timing - booked on a different day/period,Ops - Trade Support,3363.73,3363.73,0.0,2026-02-02,,,,,,,OPEN
+BRK-00183,T101412,TIMING,Timing - booked on a different day/period,Ops - Trade Support,880.05,880.05,0.0,2026-02-02,,,,,,,OPEN
+BRK-00184,T102237,TIMING,Timing - booked on a different day/period,Ops - Trade Support,2768.13,2768.13,0.0,2026-02-02,,,,,,,OPEN
+BRK-00185,T102849,TIMING,Timing - booked on a different day/period,Ops - Trade Support,561.95,561.95,0.0,2026-02-02,,,,,,,OPEN
+BRK-00186,T103253,TIMING,Timing - booked on a different day/period,Ops - Trade Support,7259.67,7259.67,0.0,2026-02-02,,,,,,,OPEN
+BRK-00187,T103536,TIMING,Timing - booked on a different day/period,Ops - Trade Support,6526.65,6526.65,0.0,2026-02-02,,,,,,,OPEN
+BRK-00188,T103587,TIMING,Timing - booked on a different day/period,Ops - Trade Support,518.51,518.51,0.0,2026-02-02,,,,,,,OPEN
+BRK-00189,T104382,TIMING,Timing - booked on a different day/period,Ops - Trade Support,5025.96,5025.96,0.0,2026-02-02,,,,,,,OPEN
+BRK-00190,T104556,TIMING,Timing - booked on a different day/period,Ops - Trade Support,1296.08,1296.08,0.0,2026-02-02,,,,,,,OPEN
+BRK-00191,T104564,TIMING,Timing - booked on a different day/period,Ops - Trade Support,1817.74,1817.74,0.0,2026-02-02,,,,,,,OPEN
+BRK-00192,T104910,TIMING,Timing - booked on a different day/period,Ops - Trade Support,29178.15,29178.15,0.0,2026-02-02,,,,,,,OPEN
+BRK-00193,T105054,TIMING,Timing - booked on a different day/period,Ops - Trade Support,3756.14,3756.14,0.0,2026-02-02,,,,,,,OPEN
+BRK-00194,T105359,TIMING,Timing - booked on a different day/period,Ops - Trade Support,4516.47,4516.47,0.0,2026-02-02,,,,,,,OPEN
+BRK-00195,T105390,TIMING,Timing - booked on a different day/period,Ops - Trade Support,15855.79,15855.79,0.0,2026-02-02,,,,,,,OPEN
+BRK-00196,T105423,TIMING,Timing - booked on a different day/period,Ops - Trade Support,2408.25,2408.25,0.0,2026-02-02,,,,,,,OPEN
+BRK-00197,T105635,TIMING,Timing - booked on a different day/period,Ops - Trade Support,918.12,918.12,0.0,2026-02-02,,,,,,,OPEN
+BRK-00198,T106062,TIMING,Timing - booked on a different day/period,Ops - Trade Support,11886.07,11886.07,0.0,2026-02-02,,,,,,,OPEN
+BRK-00199,T106542,TIMING,Timing - booked on a different day/period,Ops - Trade Support,1831.02,1831.02,0.0,2026-02-02,,,,,,,OPEN
+BRK-00200,T106588,TIMING,Timing - booked on a different day/period,Ops - Trade Support,6040.86,6040.86,0.0,2026-02-02,,,,,,,OPEN
+BRK-00201,T106598,TIMING,Timing - booked on a different day/period,Ops - Trade Support,364.01,364.01,0.0,2026-02-02,,,,,,,OPEN
+BRK-00202,T106734,TIMING,Timing - booked on a different day/period,Ops - Trade Support,4756.59,4756.59,0.0,2026-02-02,,,,,,,OPEN
+BRK-00203,T107094,TIMING,Timing - booked on a different day/period,Ops - Trade Support,1622.63,1622.63,0.0,2026-02-02,,,,,,,OPEN
+BRK-00204,T107889,TIMING,Timing - booked on a different day/period,Ops - Trade Support,3502.96,3502.96,0.0,2026-02-02,,,,,,,OPEN
+BRK-00205,T108157,TIMING,Timing - booked on a different day/period,Ops - Trade Support,1729.04,1729.04,0.0,2026-02-02,,,,,,,OPEN
+BRK-00206,T108379,TIMING,Timing - booked on a different day/period,Ops - Trade Support,1938.14,1938.14,0.0,2026-02-02,,,,,,,OPEN
+BRK-00207,T108642,TIMING,Timing - booked on a different day/period,Ops - Trade Support,796.29,796.29,0.0,2026-02-02,,,,,,,OPEN
+BRK-00208,T110359,TIMING,Timing - booked on a different day/period,Ops - Trade Support,415.02,415.02,0.0,2026-02-02,,,,,,,OPEN
+BRK-00209,T110841,TIMING,Timing - booked on a different day/period,Ops - Trade Support,7926.41,7926.41,0.0,2026-02-02,,,,,,,OPEN
+BRK-00210,T111016,TIMING,Timing - booked on a different day/period,Ops - Trade Support,18336.84,18336.84,0.0,2026-02-02,,,,,,,OPEN
+BRK-00211,T111315,TIMING,Timing - booked on a different day/period,Ops - Trade Support,8680.4,8680.4,0.0,2026-02-02,,,,,,,OPEN
+BRK-00212,T111598,TIMING,Timing - booked on a different day/period,Ops - Trade Support,7550.84,7550.84,0.0,2026-02-02,,,,,,,OPEN
+BRK-00213,T111647,TIMING,Timing - booked on a different day/period,Ops - Trade Support,18064.21,18064.21,0.0,2026-02-02,,,,,,,OPEN
+BRK-00214,T111783,TIMING,Timing - booked on a different day/period,Ops - Trade Support,13046.59,13046.59,0.0,2026-02-02,,,,,,,OPEN
+BRK-00215,T112201,TIMING,Timing - booked on a different day/period,Ops - Trade Support,1455.3,1455.3,0.0,2026-02-02,,,,,,,OPEN
+BRK-00216,T112754,TIMING,Timing - booked on a different day/period,Ops - Trade Support,1036.87,1036.87,0.0,2026-02-02,,,,,,,OPEN
+BRK-00217,T113920,TIMING,Timing - booked on a different day/period,Ops - Trade Support,8465.52,8465.52,0.0,2026-02-02,,,,,,,OPEN
+BRK-00218,T114478,TIMING,Timing - booked on a different day/period,Ops - Trade Support,988.05,988.05,0.0,2026-02-02,,,,,,,OPEN
+BRK-00219,T115208,TIMING,Timing - booked on a different day/period,Ops - Trade Support,6295.93,6295.93,0.0,2026-02-02,,,,,,,OPEN
+BRK-00220,T115619,TIMING,Timing - booked on a different day/period,Ops - Trade Support,4092.88,4092.88,0.0,2026-02-02,,,,,,,OPEN
+BRK-00221,T116062,TIMING,Timing - booked on a different day/period,Ops - Trade Support,347.79,347.79,0.0,2026-02-02,,,,,,,OPEN
+BRK-00222,T116322,TIMING,Timing - booked on a different day/period,Ops - Trade Support,1292.47,1292.47,0.0,2026-02-02,,,,,,,OPEN
+BRK-00223,T116838,TIMING,Timing - booked on a different day/period,Ops - Trade Support,6313.12,6313.12,0.0,2026-02-02,,,,,,,OPEN
+BRK-00224,T118090,TIMING,Timing - booked on a different day/period,Ops - Trade Support,605.18,605.18,0.0,2026-02-02,,,,,,,OPEN
+BRK-00225,T118468,TIMING,Timing - booked on a different day/period,Ops - Trade Support,9137.43,9137.43,0.0,2026-02-02,,,,,,,OPEN
+BRK-00226,T118571,TIMING,Timing - booked on a different day/period,Ops - Trade Support,1677.73,1677.73,0.0,2026-02-02,,,,,,,OPEN
+BRK-00227,T118573,TIMING,Timing - booked on a different day/period,Ops - Trade Support,12213.11,12213.11,0.0,2026-02-02,,,,,,,OPEN
+BRK-00228,T118670,TIMING,Timing - booked on a different day/period,Ops - Trade Support,14261.2,14261.2,0.0,2026-02-02,,,,,,,OPEN
+BRK-00229,T118864,TIMING,Timing - booked on a different day/period,Ops - Trade Support,4977.29,4977.29,0.0,2026-02-02,,,,,,,OPEN
+BRK-00230,T120051,TIMING,Timing - booked on a different day/period,Ops - Trade Support,2192.19,2192.19,0.0,2026-02-02,,,,,,,OPEN
+BRK-00231,T121009,TIMING,Timing - booked on a different day/period,Ops - Trade Support,44358.68,44358.68,0.0,2026-02-02,,,,,,,OPEN
+BRK-00232,T121131,TIMING,Timing - booked on a different day/period,Ops - Trade Support,3481.98,3481.98,0.0,2026-02-02,,,,,,,OPEN
+BRK-00233,T121134,TIMING,Timing - booked on a different day/period,Ops - Trade Support,6937.01,6937.01,0.0,2026-02-02,,,,,,,OPEN
+BRK-00234,T121201,TIMING,Timing - booked on a different day/period,Ops - Trade Support,41478.1,41478.1,0.0,2026-02-02,,,,,,,OPEN
+BRK-00235,T121208,TIMING,Timing - booked on a different day/period,Ops - Trade Support,11555.87,11555.87,0.0,2026-02-02,,,,,,,OPEN
+BRK-00236,T121423,TIMING,Timing - booked on a different day/period,Ops - Trade Support,3951.26,3951.26,0.0,2026-02-02,,,,,,,OPEN
+BRK-00237,T121643,TIMING,Timing - booked on a different day/period,Ops - Trade Support,1747.83,1747.83,0.0,2026-02-02,,,,,,,OPEN
+BRK-00238,T121837,TIMING,Timing - booked on a different day/period,Ops - Trade Support,2183.32,2183.32,0.0,2026-02-02,,,,,,,OPEN
+BRK-00239,T121920,TIMING,Timing - booked on a different day/period,Ops - Trade Support,9955.44,9955.44,0.0,2026-02-02,,,,,,,OPEN
+BRK-00240,T122512,TIMING,Timing - booked on a different day/period,Ops - Trade Support,520.34,520.34,0.0,2026-02-02,,,,,,,OPEN
+BRK-00241,T122623,TIMING,Timing - booked on a different day/period,Ops - Trade Support,9937.66,9937.66,0.0,2026-02-02,,,,,,,OPEN
+BRK-00242,T123267,TIMING,Timing - booked on a different day/period,Ops - Trade Support,13987.29,13987.29,0.0,2026-02-02,,,,,,,OPEN
+BRK-00243,T124262,TIMING,Timing - booked on a different day/period,Ops - Trade Support,3812.76,3812.76,0.0,2026-02-02,,,,,,,OPEN
+BRK-00244,T128027,TIMING,Timing - booked on a different day/period,Ops - Trade Support,1881.37,1881.37,0.0,2026-02-02,,,,,,,OPEN
+BRK-00245,T128325,TIMING,Timing - booked on a different day/period,Ops - Trade Support,4151.49,4151.49,0.0,2026-02-02,,,,,,,OPEN
+BRK-00246,T128461,TIMING,Timing - booked on a different day/period,Ops - Trade Support,6449.91,6449.91,0.0,2026-02-02,,,,,,,OPEN
+BRK-00247,T131150,TIMING,Timing - booked on a different day/period,Ops - Trade Support,1762.29,1762.29,0.0,2026-02-02,,,,,,,OPEN
+BRK-00248,T131308,TIMING,Timing - booked on a different day/period,Ops - Trade Support,5191.44,5191.44,0.0,2026-02-02,,,,,,,OPEN
+BRK-00249,T131444,TIMING,Timing - booked on a different day/period,Ops - Trade Support,881.98,881.98,0.0,2026-02-02,,,,,,,OPEN
+BRK-00250,T132030,TIMING,Timing - booked on a different day/period,Ops - Trade Support,28301.82,28301.82,0.0,2026-02-02,,,,,,,OPEN
+BRK-00251,T132081,TIMING,Timing - booked on a different day/period,Ops - Trade Support,4021.46,4021.46,0.0,2026-02-02,,,,,,,OPEN
+BRK-00252,T132582,TIMING,Timing - booked on a different day/period,Ops - Trade Support,2601.31,2601.31,0.0,2026-02-02,,,,,,,OPEN
+BRK-00253,T132991,TIMING,Timing - booked on a different day/period,Ops - Trade Support,1995.96,1995.96,0.0,2026-02-02,,,,,,,OPEN
+BRK-00254,T133117,TIMING,Timing - booked on a different day/period,Ops - Trade Support,3003.1,3003.1,0.0,2026-02-02,,,,,,,OPEN
+BRK-00255,T133513,TIMING,Timing - booked on a different day/period,Ops - Trade Support,2252.22,2252.22,0.0,2026-02-02,,,,,,,OPEN
+BRK-00256,T134203,TIMING,Timing - booked on a different day/period,Ops - Trade Support,27206.23,27206.23,0.0,2026-02-02,,,,,,,OPEN
+BRK-00257,T134353,TIMING,Timing - booked on a different day/period,Ops - Trade Support,881.72,881.72,0.0,2026-02-02,,,,,,,OPEN
+BRK-00258,T134628,TIMING,Timing - booked on a different day/period,Ops - Trade Support,2530.83,2530.83,0.0,2026-02-02,,,,,,,OPEN
+BRK-00259,T136021,TIMING,Timing - booked on a different day/period,Ops - Trade Support,771.82,771.82,0.0,2026-02-02,,,,,,,OPEN
+BRK-00260,T136524,TIMING,Timing - booked on a different day/period,Ops - Trade Support,2921.79,2921.79,0.0,2026-02-02,,,,,,,OPEN
+BRK-00261,T136823,TIMING,Timing - booked on a different day/period,Ops - Trade Support,2907.65,2907.65,0.0,2026-02-02,,,,,,,OPEN
+BRK-00262,T137109,TIMING,Timing - booked on a different day/period,Ops - Trade Support,4661.58,4661.58,0.0,2026-02-02,,,,,,,OPEN
+BRK-00263,T137151,TIMING,Timing - booked on a different day/period,Ops - Trade Support,32294.7,32294.7,0.0,2026-02-02,,,,,,,OPEN
+BRK-00264,T137474,TIMING,Timing - booked on a different day/period,Ops - Trade Support,2093.9,2093.9,0.0,2026-02-02,,,,,,,OPEN
+BRK-00265,T137556,TIMING,Timing - booked on a different day/period,Ops - Trade Support,36183.83,36183.83,0.0,2026-02-02,,,,,,,OPEN
+BRK-00266,T137877,TIMING,Timing - booked on a different day/period,Ops - Trade Support,600.02,600.02,0.0,2026-02-02,,,,,,,OPEN
+BRK-00267,T138538,TIMING,Timing - booked on a different day/period,Ops - Trade Support,1016.25,1016.25,0.0,2026-02-02,,,,,,,OPEN
+BRK-00268,T138552,TIMING,Timing - booked on a different day/period,Ops - Trade Support,11796.52,11796.52,0.0,2026-02-02,,,,,,,OPEN
+BRK-00269,T139135,TIMING,Timing - booked on a different day/period,Ops - Trade Support,4767.32,4767.32,0.0,2026-02-02,,,,,,,OPEN
+BRK-00270,T139289,TIMING,Timing - booked on a different day/period,Ops - Trade Support,5648.41,5648.41,0.0,2026-02-02,,,,,,,OPEN
+BRK-00271,T139710,TIMING,Timing - booked on a different day/period,Ops - Trade Support,40090.75,40090.75,0.0,2026-02-02,,,,,,,OPEN
+BRK-00272,T139744,TIMING,Timing - booked on a different day/period,Ops - Trade Support,8477.23,8477.23,0.0,2026-02-02,,,,,,,OPEN
+BRK-00273,T140032,TIMING,Timing - booked on a different day/period,Ops - Trade Support,5817.64,5817.64,0.0,2026-02-02,,,,,,,OPEN
+BRK-00274,T140720,TIMING,Timing - booked on a different day/period,Ops - Trade Support,989.56,989.56,0.0,2026-02-02,,,,,,,OPEN
+BRK-00275,T140809,TIMING,Timing - booked on a different day/period,Ops - Trade Support,3608.53,3608.53,0.0,2026-02-02,,,,,,,OPEN
+BRK-00276,T140941,TIMING,Timing - booked on a different day/period,Ops - Trade Support,30042.48,30042.48,0.0,2026-02-02,,,,,,,OPEN
+BRK-00277,T141090,TIMING,Timing - booked on a different day/period,Ops - Trade Support,1394.62,1394.62,0.0,2026-02-02,,,,,,,OPEN
+BRK-00278,T142355,TIMING,Timing - booked on a different day/period,Ops - Trade Support,2872.41,2872.41,0.0,2026-02-02,,,,,,,OPEN
+BRK-00279,T142507,TIMING,Timing - booked on a different day/period,Ops - Trade Support,998.01,998.01,0.0,2026-02-02,,,,,,,OPEN
+BRK-00280,T142741,TIMING,Timing - booked on a different day/period,Ops - Trade Support,1547.37,1547.37,0.0,2026-02-02,,,,,,,OPEN
+BRK-00281,T142869,TIMING,Timing - booked on a different day/period,Ops - Trade Support,2760.53,2760.53,0.0,2026-02-02,,,,,,,OPEN
+BRK-00282,T143010,TIMING,Timing - booked on a different day/period,Ops - Trade Support,1091.54,1091.54,0.0,2026-02-02,,,,,,,OPEN
+BRK-00283,T143399,TIMING,Timing - booked on a different day/period,Ops - Trade Support,1498.45,1498.45,0.0,2026-02-02,,,,,,,OPEN
+BRK-00284,T144560,TIMING,Timing - booked on a different day/period,Ops - Trade Support,11104.39,11104.39,0.0,2026-02-02,,,,,,,OPEN
+BRK-00285,T144929,TIMING,Timing - booked on a different day/period,Ops - Trade Support,2772.76,2772.76,0.0,2026-02-02,,,,,,,OPEN
+BRK-00286,T145220,TIMING,Timing - booked on a different day/period,Ops - Trade Support,378.82,378.82,0.0,2026-02-02,,,,,,,OPEN
+BRK-00287,T145563,TIMING,Timing - booked on a different day/period,Ops - Trade Support,15528.37,15528.37,0.0,2026-02-02,,,,,,,OPEN
+BRK-00288,T146764,TIMING,Timing - booked on a different day/period,Ops - Trade Support,1521.09,1521.09,0.0,2026-02-02,,,,,,,OPEN
+BRK-00289,T146808,TIMING,Timing - booked on a different day/period,Ops - Trade Support,153694.75,153694.75,0.0,2026-02-02,,,,,,,OPEN
+BRK-00290,T147084,TIMING,Timing - booked on a different day/period,Ops - Trade Support,923.72,923.72,0.0,2026-02-02,,,,,,,OPEN
+BRK-00291,T147297,TIMING,Timing - booked on a different day/period,Ops - Trade Support,2912.15,2912.15,0.0,2026-02-02,,,,,,,OPEN
+BRK-00292,T147391,TIMING,Timing - booked on a different day/period,Ops - Trade Support,1102.48,1102.48,0.0,2026-02-02,,,,,,,OPEN
+BRK-00293,T147597,TIMING,Timing - booked on a different day/period,Ops - Trade Support,787.48,787.48,0.0,2026-02-02,,,,,,,OPEN
+BRK-00294,T147996,TIMING,Timing - booked on a different day/period,Ops - Trade Support,14096.78,14096.78,0.0,2026-02-02,,,,,,,OPEN
+BRK-00295,T148233,TIMING,Timing - booked on a different day/period,Ops - Trade Support,3944.93,3944.93,0.0,2026-02-02,,,,,,,OPEN
+BRK-00296,T149520,TIMING,Timing - booked on a different day/period,Ops - Trade Support,1121.28,1121.28,0.0,2026-02-02,,,,,,,OPEN
+BRK-00297,T149909,TIMING,Timing - booked on a different day/period,Ops - Trade Support,4102.98,4102.98,0.0,2026-02-02,,,,,,,OPEN
+BRK-00298,T149921,TIMING,Timing - booked on a different day/period,Ops - Trade Support,20790.67,20790.67,0.0,2026-02-02,,,,,,,OPEN
+BRK-00299,T149953,TIMING,Timing - booked on a different day/period,Ops - Trade Support,1154.87,1154.87,0.0,2026-02-02,,,,,,,OPEN
+BRK-00300,T149954,TIMING,Timing - booked on a different day/period,Ops - Trade Support,1688.3,1688.3,0.0,2026-02-02,,,,,,,OPEN
